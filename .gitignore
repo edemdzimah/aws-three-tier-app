@@ -1,0 +1,14 @@
+# Terraform files - these contain sensitive data
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+
+# Key files - NEVER upload these to GitHub
+*.pem
+*.ppk
+
+# System files
+.DS_Store
+Thumbs.db
